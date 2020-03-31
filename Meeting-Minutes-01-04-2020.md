@@ -2,6 +2,7 @@
 * How to delegate work efficiently
 * Should we give option to remove songs from queue? - Only our own songs
 * Column in song queue that mentions the person who added the song
+* ESLint bugged on server?
 
 ### Functionality
 
