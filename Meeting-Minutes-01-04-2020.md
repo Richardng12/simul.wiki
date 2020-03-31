@@ -15,3 +15,9 @@
 * Lobbies - endpoints for making lobby, getting lobby, getting users in lobby
 * Multiple lobbies.
 * Playing songs, getting time at which song is played
+
+
+### Goals Front-end by end of this week
+* Finishing music player
+* Finishing Chat
+* Displaying correct user information on page
