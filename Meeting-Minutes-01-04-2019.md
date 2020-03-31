@@ -14,3 +14,4 @@
 * Integrate back-end auth to front-end
 * Lobbies - endpoints for making lobby, getting lobby, getting users in lobby
 * Multiple lobbies.
+* Playing songs, getting time at which song is played
