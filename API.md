@@ -61,7 +61,7 @@ Return parameters:
 | title          | String |
 | artist         | String |
 | added_by       | String | Who added the song to the playlist |
-| spotifyUrl     | String |
+| spotifyId      | String |
 
 ## api/lobbies
 
@@ -95,17 +95,17 @@ Send Parameters:
 
 | Parameter Name | Format | Notes |
 | -------------- | ------ | ----- |
-| spotifyUrl     | String |
+| spotifyId      | String |
 
 Return parameters:
 
-| Parameter Name  | Format        | Notes |
-| --------------- | ------------- | ----- |
-| song            | array of next |
-| song.\_id       | String        |
-| song.title      | String        |
-| song.artist     | String        |
-| song.spotifyUrl | String        |
+| Parameter Name | Format        | Notes |
+| -------------- | ------------- | ----- |
+| song           | array of next |
+| song.\_id      | String        |
+| song.title     | String        |
+| song.artist    | String        |
+| song.spotifyId | String        |
 
 ## api/lobbies/{id}/users
 
