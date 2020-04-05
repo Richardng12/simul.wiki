@@ -129,7 +129,7 @@ Return parameters:
 | user.displayName | String        |
 | user.thumbnail   | String        |
 
-## api/lobbies/{id}/songs
+## api/lobbies/{id}
 
 Method: POST
 
