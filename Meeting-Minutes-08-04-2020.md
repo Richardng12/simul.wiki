@@ -9,6 +9,6 @@ Goals Back-end by end of this week
 
 Goals Front-end by end of this week
 
-*     Finishing music player
-*     Finishing Chat
-*     Displaying correct user information on page
+*   Finishing music player
+*   Finishing Chat
+*   Displaying correct user information on page
