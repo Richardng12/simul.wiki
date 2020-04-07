@@ -1,6 +1,7 @@
 ### Notes:
 * Research how to get current timestamp, sync music 
 * Auth is a pain, same goals as last week
+* Figure out postman auth testing
 
 
 
