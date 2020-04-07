@@ -42,7 +42,7 @@ Return Parameters:
 | currentSongTimestamp | String               |
 | currentSongLyrics    | String               |
 
-## api/songs/{id}
+## api/lobbies/{id}/songs/{id}
 
 Method: GET
 
