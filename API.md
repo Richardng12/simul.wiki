@@ -82,7 +82,7 @@ Return parameters:
 
 ## api/lobbies/{id}/songs
 
-Method: POST
+Method: PATCH
 
 Purpose: Add a new song to the queue in the lobby
 
