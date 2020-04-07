@@ -41,11 +41,6 @@ Return Parameters:
 | currentSongId        | String               |
 | currentSongTimestamp | String               |
 | currentSongLyrics    | String               |
-| messages             | array of next        |
-| messages.id          | String               |
-| messages.body        | String               |
-| messages.author      | String               |
-| messages.date_time   | String in ISO format |
 
 ## api/songs/{id}
 
@@ -128,25 +123,3 @@ Return parameters:
 | user.username    | String        |
 | user.displayName | String        |
 | user.thumbnail   | String        |
-
-## api/lobbies/{id}
-
-Method: POST
-
-Purpose: Write a message in the lobby chat
-
-Send parameters:
-
-| Parameter Name | Format | Notes |
-| -------------- | ------ | ----- |
-| messageBody    | String |
-
-Return parameters:
-
-| Parameter Name    | Format        | Notes |
-| ----------------- | ------------- | ----- |
-| message           | array of next |
-| message.\_id      | string        |
-| message.body      | String        |
-| message.date_time | String in ISO |
-| message.author    | String        |
