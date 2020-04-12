@@ -38,9 +38,6 @@ Return Parameters:
 | users.isAdmin        | Boolean              |
 | songs                | array of next        |
 | songs.\_id           | String               |
-| currentSongId        | String               |
-| currentSongTimestamp | String               |
-| currentSongLyrics    | String               |
 
 ## api/lobbies/{id}/songs/{id}
 
