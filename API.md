@@ -120,3 +120,15 @@ Return parameters:
 | user.username    | String        |
 | user.displayName | String        |
 | user.thumbnail   | String        |
+
+## api/lobbies/{id}/songs
+
+Method: DELETE
+
+Purpose: Delete a song from the lobby
+
+Send parameters:
+
+| Parameter Name | Format | Notes |
+| -------------- | ------ | ----- |
+| spotifyId      | String |
