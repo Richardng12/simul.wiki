@@ -1,0 +1,8 @@
+List of current bugs:
+
+Due to our usage of the beta Spotify Web Player SDK, there were many issues with playback that were unavoidable.
+
+List of current bugs that will be fixed in the future
+
+* Music does not stop playing when leaving lobby, only when refreshing
+* When two users are in the same lobby, and one of them queue a song, it will be synced, however if another song is queued, both users may have to refresh the page. To remedy this, queue all the songs you want first, then get all users to refresh the page. This is problem between socket.io and the Spotify SDK sending messages to eachother
