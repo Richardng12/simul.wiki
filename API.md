@@ -101,7 +101,7 @@ Return parameters:
 
 ## api/lobbies/{id}/users
 
-Method: POST
+Method: PATCH
 
 Purpose: Add a new member to the lobby
 
