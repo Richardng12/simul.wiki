@@ -1,4 +1,5 @@
 * [Home](https://github.com/Richardng12/simul/wiki)
+* [Proposal](https://github.com/Richardng12/simul/wiki/Proposal)
 * Meeting Minutes
    * [Meeting Minutes 01](https://github.com/Richardng12/simul/wiki/Meeting-minutes-01)
    * [Meeting Minutes 02](https://github.com/Richardng12/simul/wiki/Meeting-minutes-02)
@@ -10,3 +11,10 @@
    * [Meeting Minutes 08](https://github.com/Richardng12/simul/wiki/Meeting-minutes-08)
    * [Meeting Minutes 09](https://github.com/Richardng12/simul/wiki/Meeting-minutes-09)
    * [Meeting Minutes 10](https://github.com/Richardng12/simul/wiki/Meeting-minutes-10)
+* Misc
+   * [Environmental Variables](https://github.com/Richardng12/simul/wiki/Environmental-Variables)
+   * [Bugs](https://github.com/Richardng12/simul/wiki/Bugs)
+* Architecture
+   *[API](https://github.com/Richardng12/simul/wiki/API)
+
+
