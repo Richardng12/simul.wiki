@@ -16,6 +16,7 @@
    * [Bugs](https://github.com/Richardng12/simul/wiki/Bugs)
 * Architecture
    * [API](https://github.com/Richardng12/simul/wiki/API)
+   * [Architecture-Diagram](https://github.com/Richardng12/simul/wiki/Architecture-Diagram)
 * Tools & Technology
    * [Spotify Tools](https://github.com/Richardng12/simul/wiki/Spotify)
    * [Web Scraping](https://github.com/Richardng12/simul/wiki/WebScrape)
