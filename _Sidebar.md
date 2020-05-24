@@ -17,7 +17,7 @@
 * Architecture
    * [API](https://github.com/Richardng12/simul/wiki/API)
 * Tools & Technology
-   * [SpotifySDK](https://github.com/Richardng12/simul/wiki/SpotifySDK)
+   * [Spotify Tools](https://github.com/Richardng12/simul/wiki/Spotify)
    * [Web Scraping](https://github.com/Richardng12/simul/wiki/WebScrape)
    * [Socket.IO](https://github.com/Richardng12/simul/wiki/Socket.IO)
    * [PassportJS](https://github.com/Richardng12/simul/wiki/PassportJS)
