@@ -20,4 +20,5 @@
    * [SpotifySDK](https://github.com/Richardng12/simul/wiki/SpotifySDK)
    * [Web Scraping](https://github.com/Richardng12/simul/wiki/WebScrape)
    * [Socket.IO](https://github.com/Richardng12/simul/wiki/Socket.IO)
+   * [PassportJS](https://github.com/Richardng12/simul/wiki/PassportJS)
 
