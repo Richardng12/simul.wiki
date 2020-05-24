@@ -15,6 +15,6 @@
    * [Environmental Variables](https://github.com/Richardng12/simul/wiki/Environmental-Variables)
    * [Bugs](https://github.com/Richardng12/simul/wiki/Bugs)
 * Architecture
-   *[API](https://github.com/Richardng12/simul/wiki/API)
+   * [API](https://github.com/Richardng12/simul/wiki/API)
 
 
