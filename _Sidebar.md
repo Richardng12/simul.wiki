@@ -24,6 +24,7 @@
    * [Redux](https://github.com/Richardng12/simul/wiki/Redux)
 * Testing
    * [Back-end Tests](https://github.com/Richardng12/simul/wiki/Back-End-Tests)
+   * [Front-end Tests](https://github.com/Richardng12/simul/wiki/Front-end-Tests)
 * [Future Work](https://github.com/Richardng12/simul/wiki/Future-Work)
 
 
