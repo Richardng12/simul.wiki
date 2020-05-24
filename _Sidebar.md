@@ -17,4 +17,5 @@
 * Architecture
    * [API](https://github.com/Richardng12/simul/wiki/API)
 * Tools & Technology
+   * [SpotifySDK](https://github.com/Richardng12/simul/wiki/SpotifySDK)
 
