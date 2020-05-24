@@ -23,4 +23,6 @@
    * [PassportJS](https://github.com/Richardng12/simul/wiki/PassportJS)
    * [Redux](https://github.com/Richardng12/simul/wiki/Redux)
 * Testing
+   * [Back-end Tests](https://github.com/Richardng12/simul/wiki/Back-End-Tests)
+
 
