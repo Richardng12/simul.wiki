@@ -12,7 +12,6 @@
    * [Meeting Minutes 09](https://github.com/Richardng12/simul/wiki/Meeting-minutes-09)
    * [Meeting Minutes 10](https://github.com/Richardng12/simul/wiki/Meeting-minutes-10)
 * Misc
-   * [Environmental Variables](https://github.com/Richardng12/simul/wiki/Environmental-Variables)
    * [Bugs](https://github.com/Richardng12/simul/wiki/Bugs)
 * Architecture
    * [API](https://github.com/Richardng12/simul/wiki/API)
